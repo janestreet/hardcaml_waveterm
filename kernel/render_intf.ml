@@ -110,7 +110,7 @@ module type S = sig
     -> Data.t Waves.t
     -> unit
 
-  (** draw standard user inferface (names, values, waveforms left to right *)
+  (** draw standard user interface (names, values, waveforms left to right *)
   val draw_ui
     :  ?signals_alignment:Text_alignment.t
     -> ?style:Window_styles.t

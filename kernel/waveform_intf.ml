@@ -22,7 +22,7 @@ open! Hardcaml
     [display_width] and [display_height] set the overall size of the displayed waveform.
     An auto scaling routine assigns approximately [1/3] of the display for the signals and
     values windows. The default size is 70 characters wide with the height automatically
-    inferred (upto a max of 256). The minimum size is 7 characters wide and 3 high and an
+    inferred (up to a max of 256). The minimum size is 7 characters wide and 3 high and an
     exception is raised otherwise.
 
     [signals_alignment] changes the text alignment of the displayed signals names. By
