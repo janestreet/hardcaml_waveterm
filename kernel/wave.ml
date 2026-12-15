@@ -88,7 +88,7 @@ let get_format : _ t -> Wave_format.t = function
 let get_height_in_chars t =
   match t with
   | Empty _ ->
-    (* You can set this it 1 to get a more compact render, but it looks a bit weird *)
+    (* You can set this to 1 to get a more compact render, but it looks a bit weird *)
     2
   | Divider _ -> 1
   | Data _ -> 3
